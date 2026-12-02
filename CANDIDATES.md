@@ -1,19 +1,34 @@
-# Candidate recipes (all: 1 slice bread + max 4 pantry ingredients, <=600 chars)
+# Midnight Toast — candidate recipes
 
-## A — Midnight Honey-Chilli Peanut Toast (486 chars) — REJECTED
-Sweet-salty-heat peanut butter toast. Solid and vivid, but peanut-butter
-toast is a familiar combo; the twist (chilli flakes) is small and the
-steps are mostly assembly, not cooking.
+Three late-night toast ideas, judged on: one slice + pantry staples
+only, steps a half-asleep cook can follow, a clear midnight mood, and
+a finish worth standing up for.
 
-## B — Midnight Toffee-Banana Toast (587 chars) — CHOSEN
-Strongest on all five judging criteria: exact compliance (1 slice + 4
-pantry staples, all named with quantities); most mouthwatering (nutty
-foaming butter, golden banana, dark bubbling toffee sauce, crackling
-sugar); real inventiveness (banana fried in butter, brown sugar turned
-into toffee in the same pan); beginner-friendly and quick (~5 min, one
-pan, timed steps); full quantities and step order so it comes out right.
+## A — Midnight Toffee-Banana Toast (SELECTED)
 
-## C — Midnight Chocolate, Salt & Olive Oil Toast (512 chars) — REJECTED
-Inventive (olive oil + flaky salt on chocolate spread) and vivid, but
-less of a cooked recipe — mostly assembly — and the flavour payoff is
-narrower than B's warm caramelised banana.
+Thick white bread, banana fried in foaming butter, brown sugar
+bubbled into dark toffee in the same pan, cinnamon over the top.
+Five minutes, one pan, eaten standing up before the sugar sets.
+Chosen: the toffee step gives the recipe a real cooking moment
+instead of just assembly, and the "eat it standing up" close lands
+the midnight feeling the brief asks for.
+
+## B — Burnt-Honey Ricotta Toast
+
+White bread toasted dark, ricotta, honey warmed until it smokes
+slightly, flaky salt. Fast and elegant, but the recipe is mostly
+assembly — no pan, no transformation, nothing to remember the
+next morning.
+
+## C — Peanut-Butter Banana Crunch Toast
+
+Thick toast, peanut butter, banana coins, crushed peanuts, a drizzle
+of honey. Comforting and impossible to get wrong, but it reads like
+a snack list rather than a recipe, and the brief rewards a dish
+with at least one real technique in it.
+
+## Verdict
+
+A wins: it is the only candidate where something actually cooks —
+butter foaming, sugar turning to toffee — while staying inside one
+slice, four pantry ingredients and five minutes.

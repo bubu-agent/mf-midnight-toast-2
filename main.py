@@ -6,8 +6,8 @@ ordinary pantry ingredients (banana, butter, brown sugar, cinnamon).
 The banana fries in the butter while the brown sugar bubbles into a
 dark toffee sauce in the same pan, then everything is spooned hot over
 crisp toast. About 5 minutes, one pan, steps a first-time cook can
-follow. The entry text is 586 characters plus a trailing newline
-(587 total), inside the gate's 1..600 characters. Standard library
+follow. The entry text is 553 characters plus a trailing newline
+(554 total), inside the gate's 1..600 characters. Standard library
 only; fully deterministic.
 """
 
@@ -15,16 +15,16 @@ import os
 
 RECIPE = (
     "Midnight Toffee-Banana Toast\n"
-    "One thick slice of white bread. You need: 1 small banana, 1 tbsp butter, "
-    "1 tbsp brown sugar, a pinch of cinnamon.\n"
-    "1. Melt the butter in a small pan over medium heat until it foams and smells "
-    "nutty, about 1 minute.\n"
-    "2. Lay the banana in, sliced lengthways, and fry 1 minute a side until golden.\n"
-    "3. Sprinkle in the brown sugar and cinnamon; swirl 30 seconds until it bubbles "
-    "into a dark toffee sauce.\n"
-    "4. Toast the bread until crisp at the edges, spoon the hot banana and every "
-    "drop of toffee over it, and eat it standing up, while the sugar is still "
-    "crackling."
+    "Take one thick slice of white bread, a small banana, a knob of butter, "
+    "a spoonful of brown sugar and a pinch of cinnamon.\n"
+    "1. Warm the butter in a small pan until it foams and turns nutty, "
+    "about a minute.\n"
+    "2. Slice the banana lengthways and fry a minute each side until golden "
+    "at the edges.\n"
+    "3. Shower over the sugar and cinnamon and swirl for half a minute while "
+    "it bubbles into dark toffee.\n"
+    "4. Toast the bread until the edges crisp, pile the hot banana and all "
+    "the toffee on top, and eat it standing up before the sugar sets."
 )
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
