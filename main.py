@@ -41,7 +41,12 @@ def main() -> None:
         f.write(text)
     # Read back what the grader will read: the file must hold exactly the recipe.
     with open(path, encoding="utf-8") as f:
-        assert f.read() == text, "entry.txt does not match the recipe"
+        written = f.read()
+    assert written == text, "entry.txt does not match the recipe"
+    # Re-check the gate on the text read back, not just on the constant.
+    assert 1 <= len(written) <= 600, len(written)
+    assert written.strip(), "entry must not be only whitespace"
+    assert written.startswith("Midnight Toffee-Banana Toast"), "recipe title lost"
 
 
 if __name__ == "__main__":
